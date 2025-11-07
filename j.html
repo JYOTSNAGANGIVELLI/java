@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="counter">count</h1>
+    <button onclick="increment()">increment</button>
+    <button onclick="decrement()">decrement</button>
+    <button onclick="reset()">reset</button>
+    <script>
+        let count=0;
+        function colors(){
+            let abc= document.getElementById("counter");
+            if(count>0){
+                abc.style.color="red";
+            }
+            else if(count<0){
+                abc.style.color="blue";
+            }
+            else{
+                abc.style.color="black";
+            }
+        }
+        function increment(){
+            count++;
+            document.getElementById("counter").innerHTML=count;
+            colors();
+        }
+         function decrement(){
+            count--;
+            document.getElementById("counter").innerHTML=count;
+            colors();
+        }
+        function reset(){
+            count=0;
+            document.getElementById("counter").innerHTML=count;
+            colors();
+        }
+    </script>
+</body>
+</html>
